@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Now - Professional</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="top-bar">
+            <div class="logo">
+                <img src="weather-app-main/assets/images/logo.svg" alt="Logo">
+            </div>
+            <div class="settings">
+                <div class="switch-btn">
+                    <span>Switch To Imperial</span>
+                </div>
+                <!-- <ul class="dropdown-menu pro-menu">
+                    <li class="switch-mode">Switch to Imperial</li>
+
+                    <li class="menu-section">Temperature</li>
+                    <li class="menu-item active">Celsius (°C) <i class="fa-solid fa-check"></i></li>
+                    <li class="menu-item">Fahrenheit (°F)</li>
+    
+                    <li class="menu-section">Wind Speed</li>
+                    <li class="menu-item active">km/h <i class="fa-solid fa-check"></i></li>
+                    <li class="menu-item">mph</li>
+    
+                    <li class="menu-section">Precipitation</li>
+                    <li class="menu-item active">Millimeters (mm) <i class="fa-solid fa-check"></i></li>
+                    <li class="menu-item">Inches (in)</li>
+                </ul> -->
+
+            </div>
+        </div>
+
+        <h2 class="hero-title">How’s the sky looking today?</h2>
+
+        <div class="search-container">
+            <div class="search-wrapper">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="cityInput" placeholder="Search for a place...">
+            </div>
+            <button id="searchBtn">Search</button>
+        </div>
+    </header>
+
+    <main class="dashboard">
+        <div class="main-stats">
+            <section class="current-weather-card">
+                <div class="info">
+                    <h1 class="city-name">loading...</h1>
+                    <p class="current-date">loading...</p>
+                </div>
+                <div class="temp-display">
+                    <img src="weather-app-main/assets/images/icon-sunny.webp" alt="weather-icon">
+                    <span class="temp-value">loading...</span>
+                </div>
+            </section>
+
+            <section class="details-grid">
+                <div class="detail-card">
+                    <p class="label" id="feels-like">Feels Like</p>
+                    <p class="value" id="feels-like-value">loading...</p>
+                </div>
+                <div class="detail-card">
+                    <p class="label" id="humidity">Humidity</p>
+                    <p class="value" id="humidity-value">loading...</p>
+                </div>
+                <div class="detail-card">
+                    <p class="label" id="wind-speed">Wind</p>
+                    <p class="value" id="wind-speed-value">loading...</p>
+                </div>
+                <div class="detail-card">
+                    <p class="label" id="precipitation">Precipitation</p>
+                    <p class="value" id="precipitation-value">loading...</p>
+                </div>
+            </section>
+
+            <section class="daily-forecast">
+                <h3 class="section-title">Daily forecast</h3>
+                <div class="forecast-row">
+                    <div class="day-card">
+                        <p class="day">loading...</p>
+                        <img src="weather-app-main/assets/images/icon-storm.webp" alt="">
+                        <div class="range"><span class="high">20°</span> <span class="low">14°</span></div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <aside class="hourly-forecast">
+            <div class="aside-header">
+                <h3>Hourly forecast</h3>
+                <div class="day-selector">loading...</div>
+            </div>
+            <div class="hourly-list">
+                <div class="hourly-item">
+                    <div class="time-box">
+                        <img src="weather-app-main/assets/images/icon-sunny.webp" alt="">
+                        <span>loading</span>
+                    </div>
+                    <span class="temp">loading</span>
+                </div>
+            </div>
+        </aside>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
